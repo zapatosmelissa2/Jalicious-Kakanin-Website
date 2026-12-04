@@ -143,7 +143,6 @@ nav {
     justify-content: space-between;
     padding: 80px 10%;
     position: relative;
-    isolation: isolate;
 
     background-image:
         linear-gradient(
@@ -159,19 +158,6 @@ nav {
     background-repeat: no-repeat;
 }
 
-/* HOMEPAGE DECORATIVE CIRCLE */
-
-#home::before {
-    content: "";
-    position: absolute;
-    width: 450px;
-    height: 450px;
-    left: -180px;
-    top: -120px;
-    background-color: rgba(244, 211, 94, 0.22);
-    border-radius: 50%;
-    z-index: -1;
-}
 
 /* WELCOME MESSAGE */
 
