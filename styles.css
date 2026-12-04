@@ -246,15 +246,6 @@ nav {
     isolation: isolate;
     padding: 80px 10%;
     background-color: var(--cream);
-
-    background-image: radial-gradient(
-        circle 38px at 88% 24%,
-        rgba(244, 211, 94, 0.65) 98%,
-        transparent 100%
-    );
-
-    overflow: hidden;
-    display: flow-root;
 }
 
 /* ABOUT LARGE CIRCLE */
