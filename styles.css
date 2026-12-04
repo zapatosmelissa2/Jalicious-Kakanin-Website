@@ -89,12 +89,6 @@ nav {
     transition: 0.3s ease;
 }
 
-.nav-shop-name p::after {
-    content: ".";
-    color: var(--brown);
-    font-size: 32px;
-}
-
 /* NAVIGATION LINKS */
 
 .nav-links {
